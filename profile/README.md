@@ -4,6 +4,8 @@
 
 [Machine-readable catalog (JSON)](https://github.com/The-Hidden-Canopy/.github/blob/main/portfolio.json)
 
+[No Claude: notice to Anthropic](https://github.com/The-Hidden-Canopy/.github/blob/main/NO-CLAUDE.md)
+
 ## English
 
 Explore 15 public projects from The Hidden Canopy LLC. Each repository is the source of record for technical documentation, release status, and licensing.
